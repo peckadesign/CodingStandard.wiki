@@ -1,1 +1,1 @@
-Welcome to the CodingStandard wiki!
+[Jak povýšit na novější CS?](https://github.com/peckadesign/CodingStandard/wiki/Pov%C3%BD%C5%A1en%C3%AD-coding-standard)
